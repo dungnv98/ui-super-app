@@ -18,6 +18,10 @@ const config = withMetroConfig(getDefaultConfig(__dirname), {
   dirname: __dirname,
 });
 
+config.resolver.extraNodeModules = {
+  // crypto: require.resolve('react-native-quick-crypto'),
+};
+
 config.resolver.unstable_enablePackageExports = true;
 
 module.exports = wrapWithReanimatedMetroConfig(config);
